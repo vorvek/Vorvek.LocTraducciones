@@ -1,5 +1,5 @@
 Laplace no Ma (PC Engine Super CD-ROM²) - Traducción al español
-Vorvek.Loc Traducciones - versión 1.1
+Vorvek.Loc Traducciones - versión 1.2
 =================================================================
 
 ▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓▓
@@ -13,10 +13,10 @@ El parche solo cambia la pista 2 (datos); las pistas de audio no cambian.
 
 Parche:
 
-  Laplace no Ma (Japan) (Track 02) [T-Es Vorvek.Loc v1.1].xdelta
+  Laplace no Ma (Japan) (Track 02) [T-Es Vorvek.Loc v1.2].xdelta
   Se aplica al archivo "Laplace no Ma (Japan) (Track 02).bin".
     Original:  CRC32 f909ecc2  SHA-1 f91e497825d0ac8583bbf232e5050c7af699bb8c
-    Resultado: CRC32 242086d6  SHA-1 07fc6d8f9da91add0fc5581e3be0b8e50424fb22
+    Resultado: CRC32 ea94eb43  SHA-1 d874df94ce4b1a39dd712551aef77de08e4a55b2
 
 Cómo aplicar el parche
 ----------------------
